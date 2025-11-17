@@ -20,9 +20,9 @@ export default function Home() {
   const [activeSection, setActiveSection] = useState("privacy");
 
   const handleSendMessage = () => {
+    window.location.href="https://wa.me/message/RK72RU3HXUPRF1"
     if (chatInput.trim()) {
       console.log("Message sent:", chatInput);
-      setChatInput("");
     }
   };
 
@@ -426,7 +426,7 @@ export default function Home() {
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.9 }}
                 onClick={handleSendMessage}
-                className="absolute right-2 top-1/2 -translate-y-1/2 bg-[#A1EAFB] text-[#09122C] p-3 rounded-full shadow-md hover:shadow-lg transition-all"
+                className="absolute right-2 top-1/2 cursor-pointer -translate-y-1/2 bg-[#A1EAFB] text-[#09122C] p-3 rounded-full shadow-md hover:shadow-lg transition-all"
               >
                 <Send className="w-5 h-5" />
               </motion.button>
